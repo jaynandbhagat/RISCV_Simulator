@@ -1,0 +1,21 @@
+class DecodeExecute :
+    branch = 0
+    RegWrite = 0
+    MemtoReg = 0
+    ALUOp = '00'
+    ALUSrc = '0'
+    MemWrite = 0
+    MemRead = 0
+    pc = 0
+    rs1 = "0"*5
+    rs2 = "0"*5
+    rs1_val = "0"*32
+    rs2_val = "0"*32
+    immediate = 0
+    funct3 = "0"*3
+    funct7 = "0"*6
+    rd = "0"*5
+    alu_action = ''
+    instruction = '0'*32
+    original_pc = 0
+    

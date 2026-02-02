@@ -1,0 +1,13 @@
+class MemoryWriteback :
+   RegWrite = 0 
+   MemtoReg = 0
+   read_data = "0"*32
+   ALU_result = "0"*32
+   rd = "0"*32
+   instruction = '0'*32
+   rs1 = "0"*5
+   rs2 = "0"*5
+   immediate = 0
+   alu_action = ''
+   original_pc = 0
+   pc = 0

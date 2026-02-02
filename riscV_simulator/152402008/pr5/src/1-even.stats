@@ -1,0 +1,4 @@
+python3 main.py --start 80002000 --max_inst 200 --stats 1-even.stats 2-prime
+
+Total cycles: 200
+Total instructions: 70
